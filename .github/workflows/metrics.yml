@@ -46,7 +46,7 @@ jobs:
 
           # RSS
           plugin_rss: yes
-          plugin_rss_source: https://www.ranch007.top/atom.xml
+          plugin_rss_source: https://rin-server.hongyi1728.workers.dev/rss.xml
           plugin_rss_limit: 3
 
 
