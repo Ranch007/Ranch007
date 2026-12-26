@@ -10,7 +10,7 @@ Later on, I finally got a taste of cybersecurity — a field I’d always longed
 
 Whenever I’m on GitHub and spot something interesting, I’ll casually ⭐ it, clone it locally, run it, and tinker with it. To me, that isn’t just messing around — it’s a way to unwind, play, and learn too.
 
-I’m thankful for this era, for all technologists, for every developer building on GitHub, and for AI, which has helped me untangle so many tough issues.
+I’m grateful for this era, for everyone in tech, for every developer building on GitHub, and for AI, which has helped me untangle so many tough issues.
 
 | | |
 |---|---|
