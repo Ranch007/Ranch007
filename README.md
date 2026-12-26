@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I’m a millennial whose interest in computers started with a novel.
+My interest in computers started with a novel.
 
 After my college entrance exams, I majored in computer science. I spent most of my time on computer networks, routing, and switching—though honestly, I wasn’t all that excited about networking back then; I just did okay in them. Looking back, what made me happiest was probably just the feel of typing away on a keyboard. 😄
 
